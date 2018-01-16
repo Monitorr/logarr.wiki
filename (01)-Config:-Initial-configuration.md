@@ -4,9 +4,9 @@ Last updated: 15 JAN 2018 by @seanvree
 ## Configuration:
 
 
-1) Clone/download repository to your webserver (Suggested Sub DIR eg c:\ngix\www\logarr)
+**1)** Clone/download repository to your webserver (Suggested Sub DIR eg c:\ngix\www\logarr)
 
-2) Edit the following values in `/assets/config/config.php`:
+**2)** Edit the following values in `/assets/config/config.php`:
 
 a.  Site Title
 ```
@@ -43,4 +43,4 @@ e. Logs:  Input log paths: input PATH to your LOG files where indicated.
 - Ensure the logging applications' settings are set to "roll over/refresh" the log files at regular intervals. Depening on your enviroment, large log files could cause your webserver to crash.
 - If this page is exposed to your WAN, check the logging applications' settings for senstive data within logs
 
-3.  Browse to localhost/logarr/index.php
+**3.**  Browse to localhost/logarr/index.php
