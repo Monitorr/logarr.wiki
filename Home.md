@@ -1,1 +1,9 @@
-Welcome to the logarr wiki!
+Welcome to the Logarr wiki!
+
+* [00 FAQ](https://github.com/Monitorr/logarr/wiki/(00)-FAQ)
+
+* [01 Initial configuration](https://github.com/Monitorr/logarr/wiki/(01)-Initial-configuration)
+
+
+
+Join us here if you have issues, or you wanna chill with us:  https://discord.gg/YKbRXtt
