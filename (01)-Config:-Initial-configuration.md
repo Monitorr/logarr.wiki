@@ -41,6 +41,6 @@ e. Logs:  Input log paths: input PATH to your LOG files where indicated.
 - _Logs note 1_: Path locations are CASE SENSITIVE in a Windows environment
 - _Logs note 2_: Ensure correct permissions are set on the target log file
 - _Logs note 3_: Ensure the logging applications' settings are set to "roll over/refresh" the log files at regular intervals. Depening on your enviroment, large log files could cause your webserver to crash.
-- If this page is exposed to your WAN, check the logging applications' settings for senstive data within logs
+- _Logs note 4_: If this page is exposed to your WAN, check the logging applications' settings for senstive data within logs
 
 **3.**  Browse to localhost/logarr/index.php
