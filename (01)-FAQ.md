@@ -18,4 +18,4 @@ Last updated: 15 JAN 2018 by @seanvree
 
 **3)**  Mobile browsing: May or may not work... not designed for mobile due to the large amounts of data that is xfered.
 
-**4)** How to add dynamically-named log files?: see #57
+**4)** How to add dynamically-named log files?: see https://github.com/Monitorr/logarr/issues/57
