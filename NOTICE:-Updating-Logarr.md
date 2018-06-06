@@ -1,6 +1,6 @@
 _last edited 05 June 18 by @seanvree_
 
-## Update ALERT 1 (_05 June 2018_):
+## Update ALERT (_05 June 2018_):
 
 **Configuration change:** 
 
@@ -8,7 +8,7 @@ If updating Logarr to version 4.5 from ANY previous version, you will need to re
 
 
 
-## Update ALERT 2 (_05 June 2018_):
+## Update WARNING (_05 June 2018_):
 
 **Monitorr 5.0 will soon be released in the July 2018 timeframe.  When this version is published, updating via the UI by clicking on “check for update” in the footer MAY FAIL.**  
 
