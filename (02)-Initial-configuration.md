@@ -1,54 +1,96 @@
-Last updated: 15 JAN 2018 by @seanvree
+Last updated: 06 JUN 2018 by @seanvree
 
 
-## Configuration:
+***
+
+## Installation:
 
 
-### 1) Clone/download repository to your webserver 
-- Suggested Sub DIR eg c:\ngix\www\logarr
+1.  Clone/download the Logarr repository to your webserver:
+
 ```
 git clone https://github.com/Monitorr/logarr/
 ```
+ _NOTE: Docker repo can be found here_: https://hub.docker.com/r/monitorr/logarr/
 
-### 2) Edit config.php:
-- Edit the following values in `/assets/config/config.php`:
+2.  Browse to _<localhost\domain>/logarr/index.php_ . The required config.php file will be automatically generated from the config.sample-DATE.php file upon first browser hit to index.php.
 
-**a.  Site Title**
+3.  Configure log paths and the options detailed below in config.php.
+
+4.  Edit permissions for LOG files so the webserver can display log content.
+
+5.  Browse to: <localhost\domain>/logarr/index.php
+
+
+
+***
+
+## Configuration:
+The below options are configurable in the config.php file:
+
+
+**1.  Site Title**
 ```
 'title' => 'Logarr',
 ```
 
-**b.  Timezone**
+**2.  Timezone**:  Timezone used for UI clock.
 ```
 'timezone' => 'UTC',
 ```
-- _Timezone note 1:_ if on Linux, the timezone script will automatically select your timezone
-- _timezone note 2_: if on Windows, set the timezone. I.E.'America/Los_Angeles'. Reference Here: http://php.net/manual/en/timezones.php
+- If on Linux, the timezone script will automatically select your timezone, however, you can override this by editing this value. If on Windows, this value is a requirement. 
+- Timezone format: 'America/Los_Angeles'.  Timezones are listed here: https://php.net/manual/en/timezones.php
 
-**c. Time Refresh interval:**
-- Time display update interval (in milliseconds)
+**3.  Time Standard**:  Time format for the UI clock display
 ```
-'rftime' => '5000',
+    'timestandard' => 0,
 ```
+- Format: 1 = 12-hour format | 0 = 24-hour format
 
-**d.  Log Auto-Update interval:** 
-- Log auto-update interval (in milliseconds) when enabled via toggle switch in UI.
+
+**4.  Time Refresh interval:** _(updated)_:  Time display update interval (in milliseconds)
+```
+'rftime' => '180000',
+```
+- Specifies how frequently (in milliseconds) the UI clock will synchronize time with the hosting webserver.
+- Time deviation should be minimal, therefore suggested value is ~ 180000 ms (3 min).
+
+
+**5.  Log Auto-Update interval:** Log auto-update interval (in milliseconds) when enabled via toggle switch in UI.
 ```
 'rflog' => '30000',
 ```
-- _rflog note 1:_ Set this value with the size of your logs as a deciding factor. If set too low (below ~10000ms), your browser will crash.
-- _rflog note 2_: During log update, the browser will have NO response. 
+- Set this value with the size of your logs as a deciding factor. If set too low (below ~10000ms), your browser will crash.
+- During log update, the browser will have NO response. 
 
-**e. Logs:**
-- input PATH to your LOG files where indicated. Example:
+**6.  Update Branch:** update branch to use when updating via the Logarr GUI 
+```
+    'updateBranch' => 'develop',
+```
+- Values:   "master" or "develop".
+
+**7.  Max line limit: _(new)_:** Default line limit to display for all logs.
+```
+    'max-lines' => 2000,
+```
+
+_NOTE:  This value will drastically effect the loading time, and performance of Logarr. If the Logarr UI loads slow, lower this value and/or ensure your logs are not too large.  See "rflog" note above._
+
+
+**8.  Logs:** Absolute filesystem path to logs. 
+
+
 ```
     "Sonarr" => 'C:\ProgramData\nzbdrone\logs\sonarr.txt',
     "Radarr" => 'C:\ProgramData\Radarr\logs\radarr.txt',
     "PHP" => 'C:\php\7.1\logs\php.log',
 ```
-- _Logs note 1_: Path locations are CASE SENSITIVE in a Windows environment
-- _Logs note 2_: Ensure correct permissions are set on the target log file
-- _Logs note 3_: Ensure the logging applications' settings are set to "roll over/refresh" the log files at regular intervals. Depening on your enviroment, large log files could cause your webserver to crash.
-- _Logs note 4_: If this page is exposed to your WAN, check the logging applications' settings for senstive data within logs
+- Path locations are CASE SENSITIVE in a Windows environment
+- Ensure correct permissions are set on the target log file
+- Ensure the logging applications' settings are set to "roll over/refresh" the log files at regular intervals. Depending on your environment, large log files could cause your webserver to crash.
+- If this page is exposed to your WAN, check the logging applications' settings for sensitive data within logs
 
-### 3) Browse to localhost/logarr/index.php
+***
+
+
+**If you need help, join us on Discord here:  https://discord.gg/YKbRXtt**
