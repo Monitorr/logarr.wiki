@@ -1,5 +1,7 @@
 Welcome to the Logarr wiki!
 
+* [00 **Update Notice** _(06 JUN 2018)_](https://github.com/Monitorr/logarr/wiki/NOTICE:-Updating-Logarr)
+
 * [01 FAQ](https://github.com/Monitorr/logarr/wiki/(01)-FAQ)
 
 * [02 Initial configuration](https://github.com/Monitorr/logarr/wiki/(02)-Initial-configuration)
@@ -8,4 +10,8 @@ Welcome to the Logarr wiki!
 
 
 
-Join us here if you have issues, or you wanna chill with us:  https://discord.gg/YKbRXtt
+
+
+
+
+**If you need help, join us on Discord here:  https://discord.gg/YKbRXtt**
