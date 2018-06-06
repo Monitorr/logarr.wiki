@@ -11,7 +11,7 @@ Last updated: 06 JUN 2018 by @seanvree
 ```
 git clone https://github.com/Monitorr/logarr/
 ```
- _NOTE: Docker repo can be found here_: https://hub.docker.com/r/monitorr/logarr/
+-  _NOTE: Docker repo can be found here_: https://hub.docker.com/r/monitorr/logarr/
 
 2.  Browse to _<localhost\domain>/logarr/index.php_ . The required config.php file will be automatically generated from the config.sample-DATE.php file upon first browser hit to index.php.
 
@@ -29,7 +29,7 @@ git clone https://github.com/Monitorr/logarr/
 The below options are configurable in the config.php file:
 
 
-**1.  Site Title**
+**1.  Site Title:**
 ```
 'title' => 'Logarr',
 ```
@@ -56,7 +56,7 @@ The below options are configurable in the config.php file:
 - Time deviation should be minimal, therefore suggested value is ~ 180000 ms (3 min).
 
 
-**5.  Log Auto-Update interval:** Log auto-update interval (in milliseconds) when enabled via toggle switch in UI.
+**5.  Log Auto-Update interval:** Log auto-update interval (in milliseconds) when enabled via the toggle switch in the Logarr UI.
 ```
 'rflog' => '30000',
 ```
@@ -65,7 +65,7 @@ The below options are configurable in the config.php file:
 
 **6.  Update Branch:** update branch to use when updating via the Logarr GUI 
 ```
-    'updateBranch' => 'develop',
+    'updateBranch' => 'master',
 ```
 - Values:   "master" or "develop".
 
@@ -74,10 +74,10 @@ The below options are configurable in the config.php file:
     'max-lines' => 2000,
 ```
 
-_NOTE:  This value will drastically effect the loading time, and performance of Logarr. If the Logarr UI loads slow, lower this value and/or ensure your logs are not too large.  See "rflog" note above._
+- _NOTE:  This value will drastically effect the loading time, and performance of Logarr. If the Logarr UI loads slow, lower this value and/or ensure your logs are not too large.  See "rflog" note above._
 
 
-**8.  Logs:** Absolute filesystem path to logs. 
+**8.  Logs:** Absolute path to the log file on the webserver's filesystem. 
 
 
 ```
@@ -85,10 +85,10 @@ _NOTE:  This value will drastically effect the loading time, and performance of 
     "Radarr" => 'C:\ProgramData\Radarr\logs\radarr.txt',
     "PHP" => 'C:\php\7.1\logs\php.log',
 ```
-- Path locations are CASE SENSITIVE in a Windows environment
-- Ensure correct permissions are set on the target log file
+- Path locations are CASE SENSITIVE in a Windows environment.
+- Ensure correct permissions are set on the target log file.
 - Ensure the logging applications' settings are set to "roll over/refresh" the log files at regular intervals. Depending on your environment, large log files could cause your webserver to crash.
-- If this page is exposed to your WAN, check the logging applications' settings for sensitive data within logs
+- If your Logarr index.php page is exposed to the WAN, check the logging applications' settings for sensitive data within logs.
 
 ***
 
