@@ -26,7 +26,9 @@ git clone https://github.com/Monitorr/logarr/
 ***
 
 ## Configuration:
-The below options are configurable in the config.php file: (_[logarr install path]/assets/config/config.php_)
+The below options are configurable in the config.php file:
+
+NOTE: _The config.php file is located at: [logarr install path]/assets/config/config.php_
 
 
 **1.  Site Title:**
