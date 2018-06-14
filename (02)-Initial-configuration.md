@@ -1,4 +1,4 @@
-Last updated: 06 JUN 2018 by @seanvree
+Last updated: 13 JUN 2018 by @seanvree
 
 
 ***
@@ -13,7 +13,7 @@ git clone https://github.com/Monitorr/logarr/
 ```
 -  _NOTE: Docker repo can be found here_: https://hub.docker.com/r/monitorr/logarr/
 
-2.  Browse to _<localhost\domain>/logarr/index.php_ . The required config.php file will be automatically generated from the config.sample-DATE.php file upon first browser hit to index.php.
+2.  Browse to _<localhost\domain>/logarr/index.php_ . The required config.php file will be automatically generated from the config.sample-DATE.php file upon first browser hit to index.php at the location: _[logarr install path]/assets/config/config.php_.
 
 3.  Configure log paths and the options detailed below in config.php.
 
@@ -26,7 +26,7 @@ git clone https://github.com/Monitorr/logarr/
 ***
 
 ## Configuration:
-The below options are configurable in the config.php file:
+The below options are configurable in the config.php file: (_[logarr install path]/assets/config/config.php_)
 
 
 **1.  Site Title:**
@@ -85,7 +85,7 @@ The below options are configurable in the config.php file:
     "Radarr" => 'C:\ProgramData\Radarr\logs\radarr.txt',
     "PHP" => 'C:\php\7.1\logs\php.log',
 ```
-- Path locations are CASE SENSITIVE in a Windows environment.
+- **Path locations are CASE SENSITIVE in a Windows environment.**
 - Ensure correct permissions are set on the target log file.
 - Ensure the logging applications' settings are set to "roll over/refresh" the log files at regular intervals. Depending on your environment, large log files could cause your webserver to crash.
 - If your Logarr index.php page is exposed to the WAN, check the logging applications' settings for sensitive data within logs.
