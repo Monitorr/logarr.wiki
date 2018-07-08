@@ -1,7 +1,7 @@
 
 ***
 
-[Dynamic path](#dynamic):\
+### Dynamic Paths ###
 If an application creates multiple versions of log files and you want to always display the latest, then you can use this feature. For example when an application creates the following files:
 - `C:\logs\log20170201.txt`
 - `C:\logs\log20170202.txt`
