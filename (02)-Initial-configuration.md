@@ -13,7 +13,7 @@ git clone https://github.com/Monitorr/logarr/
 ```
 -  _NOTE: Docker repo can be found here_: https://hub.docker.com/r/monitorr/logarr/
 
-2.  Browse to _<localhost\domain>/logarr/index.php_ . The required config.php file will be automatically generated from the config.sample-DATE.php file upon first browser hit to index.php at the location: _[logarr install path]/assets/config/config.php_.
+2.  Browse to `<localhost\domain>/logarr/index.php` . The required config.php file will be automatically generated from the config.sample-DATE.php file upon first browser hit to index.php at the location: `[logarr install path]/assets/config/config.php`.
 
 3.  Configure log paths and the options detailed below in config.php.
 
@@ -28,7 +28,7 @@ git clone https://github.com/Monitorr/logarr/
 ## Configuration:
 The below options are configurable in the config.php file:
 
-NOTE: _The config.php file is located at: [logarr install path]/assets/config/config.php_
+NOTE: _The config.php file is located at: `[logarr install path]/assets/config/config.php`_
 
 
 **1.  Site Title:**
