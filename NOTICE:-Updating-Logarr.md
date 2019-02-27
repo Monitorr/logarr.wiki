@@ -1,4 +1,4 @@
-_last edited 05 June 18 by @seanvree_
+_last edited 27 FEB 19 by @seanvree_
 
 ## Update ALERT (_05 June 2018_):
 
@@ -16,9 +16,9 @@ See the Wiki section "Initial Configuration" for more information: https://githu
 
 
 
-## Update WARNING (_03 August 2018_):
+## Update WARNING (_27 FEB 2019_):
 
-**Logarr 5.0 will soon be released in the mid-August 2018 timeframe.  When this version is published, updating via the UI by clicking on “check for update” in the footer MAY FAIL.**  
+**Logarr 5.0 will soon be released in the mid-March 2019 timeframe.  When this version is published, updating via the UI by clicking on “check for update” in the footer MAY FAIL.**  
 
 **Issue**:  Beginning with version 5.0 several core functions will change with respect to how Logarr stores and manages the user’s personalized settings.  Prior to 5.0 settings are stored in the `/assets/config/config.php` file which required the user to manually edit to configure Logarr. We will migrate to an integrated web-based settings GUI which will be used to update the Logarr settings.  These settings will be stored in individual .json files hosted on the webserver’s filesystem.  Given this, **it will NOT possible to “migrate” or convert your current settings to the new Logarr 5.0**.  
 
