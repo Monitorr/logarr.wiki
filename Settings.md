@@ -9,4 +9,6 @@ If an application creates multiple versions of log files and you want to always 
 
 You can set the path to `C:\logs\log*.txt`, then the script will automatically detect which log file is the file that is currently in use. The `*` represents the dynamic part in the path.
 
+NOTE:  PHP must have READ privileges for the parent directory and ALL files within. 
+
 ***
