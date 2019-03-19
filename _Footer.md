@@ -1,0 +1,1 @@
+![Logarr](https://raw.githubusercontent.com/Monitorr/Logos/master/Logarr-white-greybg-footer.png)
