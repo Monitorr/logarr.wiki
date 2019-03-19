@@ -1,1 +1,1 @@
-![Logarr](https://raw.githubusercontent.com/Monitorr/Logos/master/logo_black_glow_text_logarr.png)
+![Logarr](https://raw.githubusercontent.com/Monitorr/Logos/master/logo_black_glow_text_logarr-crop.png)
