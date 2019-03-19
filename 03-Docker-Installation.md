@@ -1,9 +1,11 @@
 
-Lasted edited: 16 JAN 2018 by @seanvree
+Lasted edited: 19 MAR 2019 by @seanvree
 
 
 **Logarr is available in the "docker" branch and/or on DockerHub here:  https://hub.docker.com/r/monitorr/logarr/**
 
+
+[![Docker build](https://img.shields.io/docker/build/monitorr/logarr.svg?maxAge=2592000)](https://hub.docker.com/r/monitorr/logarr/)
 
 ## Configuration:
 
@@ -26,3 +28,8 @@ docker create \
 * `-v /home/logarr/config:/config` - Your preferred app data config path, IE: where you're storing the Logarr config files.
 * `-v /home/logarr/config/log:/var/log/logarrlogs` Your preferred app log path, IE: where you're storing the Logarr, Nginx, and PHP logs.
 * `-e TZ` - Your timezone, IE: `America/New_York`.
+
+
+***
+
+**If you need help, please join us on DISCORD here**:  [![Discord](https://img.shields.io/discord/102860784329052160.svg)](https://discord.gg/YKbRXtt)
