@@ -12,8 +12,6 @@ _NOTE: This page is currently updated for the Logarr 5.0 release ~ 01 APR 19._
 
 
 
+***
 
-
-
-
-**If you need help, join us on Discord here:  https://discord.gg/YKbRXtt**
+**If you need help, please join us on DISCORD here**:  [![Discord](https://img.shields.io/discord/102860784329052160.svg)](https://discord.gg/YKbRXtt)
