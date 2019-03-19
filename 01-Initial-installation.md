@@ -27,6 +27,8 @@ git clone https://github.com/Monitorr/logarr/
 
 ## Initial Configuration:
 
+### Checking PHP requirements
+
 ###  Establishing the Logarr Data Directory:
 
 ### Creating a user:
