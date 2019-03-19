@@ -4,7 +4,7 @@ _NOTE: This page is currently updated for the Logarr 5.0 release ~ 01 APR 19._
 # Installation:
 
 ## GIT:
-1.  Clone/download the Logarr repository to your webserver:
+- Clone/download the Logarr repository to your webserver:
 
 ```
 git clone https://github.com/Monitorr/logarr/
