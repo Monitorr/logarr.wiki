@@ -1,4 +1,4 @@
-_NOTE: This page is currently updated for the Logarr 5.0 release ~ 01 APR 19._
+_NOTE: This page is currently updated for the Logarr 5.0 release ~ 01 MAY 19._
 
 
 # Installation:
@@ -25,11 +25,11 @@ git clone https://github.com/Monitorr/logarr/
 
 ***
 
-## Initial Configuration:
+## Initial Setup:
 
 ### Checking PHP requirements
 
-###  Establishing the Logarr Data Directory:
+### Establishing the Logarr Data Directory:
 
 ### Creating a user:
 
