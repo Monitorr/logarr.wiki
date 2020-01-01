@@ -1,19 +1,19 @@
 Last edited 31 DEC 2019 by @seanvree
 
 
-### Below are a few examples of webserver configurations to use when hosting Monitorr:
+### Below are a few examples of webserver configurations to use when hosting Logarr:
 
 ***
 
 
 ## NGINX & Linux:
 
-- NOTE: "`alias`" should be set to the path where the Monitorr repo is cloned to on the webserver's filesystem.
+- NOTE: "`alias`" should be set to the path where the Logarr repo is cloned to on the webserver's filesystem.
 - NOTE: The example below is set for **PHP 7.0**, If you are running **7.1** or **7.2**, make sure you update the version in the `fastcgi_pass` section below.
 
 ```
-location /monitorr {
-        alias /var/www/apps/monitorr/;
+location /logarr {
+        alias /var/www/apps/logarr/;
         location ~ \.php$ {
         fastcgi_pass unix:/run/php/php7.0-fpm.sock;
                 include snippets/fastcgi-php.conf;
@@ -26,8 +26,8 @@ location /monitorr {
 ## NGINX & Docker:
 
 ```
-location /monitorr {
-	proxy_pass http://10.0.0.11:4078/monitorr;
+location /logarr {
+	proxy_pass http://10.0.0.11:4078/logarr;
 	add_header X-Frame-Options SAMEORIGIN;
 	proxy_set_header Host $host;
 	proxy_set_header X-Real-IP $remote_addr;
@@ -45,13 +45,13 @@ https://docs.organizr.app/books/installation/page/windows#bkmrk-manual-install
 
 - Your PHP installation is installed to `C:\nginx\php\`
 - PHP daemon is listening on 127.0.0.1:9000
-- You cloned/downloaded the Monitorr repo to: `c:\nginx\www\Monitorr\`
-(The main Monitorr index file should reside at: `c:\nginx\www\Monitorr\index.php`)
+- You cloned/downloaded the Logarr repo to: `c:\nginx\www\logarr\`
+(The main Logarr index file should reside at: `c:\nginx\www\logarr\index.php`)
 
 - Your NGINX Block will look like this:
 
 ```
-        location /monitorr { 
+        location /logarr { 
             root c:/nginx/www;
             autoindex on;
             index index.php;
@@ -76,7 +76,7 @@ templates {
 
 
 ## Testing:  
-- Browse to `[monitorr repo]/assets/php/phpinfo.php`
+- Browse to `[logarr repo]/assets/php/phpinfo.php`
 - Your browser output should look like this:
 
 <img src="https://i.imgur.com/4uhvw0W.png">
