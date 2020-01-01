@@ -21,7 +21,6 @@ location /logarr {
                 include fastcgi_params;
         }
 }
-
 ```
 ## NGINX & Docker:
 
