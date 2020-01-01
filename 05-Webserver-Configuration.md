@@ -8,8 +8,8 @@ Last edited 31 DEC 2019 by @seanvree
 
 ## NGINX & Linux:
 
-- NOTE: "`alias`" should be set to the path where the Logarr repo is cloned to on the webserver's filesystem.
-- NOTE: The example below is set for **PHP 7.0**, If you are running **7.1** or **7.2**, make sure you update the version in the `fastcgi_pass` section below.
+- NOTE: "`alias`" should be set to the root path of the Logarr repo on the webserver's filesystem.
+- NOTE: The example below is set for **PHP 7.0**, if other versions of PHP are installed  ( **7.1** or **7.2** ), make sure to update the version in the `fastcgi_pass` section below.
 
 ```
 location /logarr {
@@ -38,16 +38,16 @@ location /logarr {
 
 ### Assumptions:
 
-- NGINX and PHP are already and installed on the webserver. If not, follow the below guide to install NGINX and/or PHP:
+- NGINX and PHP are installed on the webserver. If not, follow the below guide to install NGINX and/or PHP:
 
 https://docs.organizr.app/books/installation/page/windows#bkmrk-manual-install
 
-- Your PHP installation is installed to `C:\nginx\php\`
+- PHP is installed to `C:\nginx\php\`
 - PHP daemon is listening on 127.0.0.1:9000
-- You cloned/downloaded the Logarr repo to: `c:\nginx\www\logarr\`
+- The Logarr root directory path is: `c:\nginx\www\logarr\`
 (The main Logarr index file should reside at: `c:\nginx\www\logarr\index.php`)
 
-- Your NGINX Block will look like this:
+- The NGINX Block will look like this:
 
 ```
 location /logarr { 
@@ -65,7 +65,7 @@ location /logarr {
 
 ## Caddy:
 
-- Add the following to your caddyfile:
+- Add the following to the caddyfile:
 ```
 templates {
    ext .php
@@ -76,7 +76,7 @@ templates {
 
 ## Testing:  
 - Browse to `[logarr repo]/assets/php/phpinfo.php`
-- Your browser output should look like this:
+- The browser output should look like this:
 
 <img src="https://i.imgur.com/4uhvw0W.png">
 
