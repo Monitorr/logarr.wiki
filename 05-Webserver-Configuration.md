@@ -50,17 +50,17 @@ https://docs.organizr.app/books/installation/page/windows#bkmrk-manual-install
 - Your NGINX Block will look like this:
 
 ```
-        location /logarr { 
-            root c:/nginx/www;
-            autoindex on;
-            index index.php;
-            location ~ .php$ {
-                include        fastcgi_params;
-                fastcgi_param  SCRIPT_FILENAME  $document_root$fastcgi_script_name;
-                fastcgi_pass   127.0.0.1:9000;
-                fastcgi_index  index.php;
-            }
-        }
+location /logarr { 
+	root c:/nginx/www;
+	autoindex on;
+	index index.php;
+	location ~ .php$ {
+		include        fastcgi_params;
+		fastcgi_param  SCRIPT_FILENAME  $document_root$fastcgi_script_name;
+		fastcgi_pass   127.0.0.1:9000;
+		fastcgi_index  index.php;
+	}
+}
 ```
 
 ## Caddy:
