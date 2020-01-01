@@ -1,6 +1,8 @@
 last edited: 12 MAR 2019 by @seanvree
 
-_NOTE: This page is currently updated for the Logarr 5.0 release ~ 01 APR 1
+# DRAFT
+
+**NOTE: This page is currently being updated for the Logarr 5.0 release ~ FEB 2020**
 
 # Unraid installation using template
 
