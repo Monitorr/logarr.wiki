@@ -1,7 +1,7 @@
 Last edited 31 DEC 2019 by @seanvree
 
 
-### Below are a few examples of webserver configurations to use when hosting Logarr:
+### Below are examples of webserver configurations to use when hosting Logarr:
 
 ***
 
