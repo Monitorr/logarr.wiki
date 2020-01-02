@@ -1,6 +1,6 @@
 
 **Getting Started**
-* [[Installation]]
+* [[00-Methodology]]
 * [[Setup Guide]]
 * [[Autostart on Linux]]
 * [[Docker]]
