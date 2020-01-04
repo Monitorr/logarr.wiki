@@ -1,4 +1,4 @@
-Last updated: 13 JUN 2018 by @seanvree
+Last updated: 03 JAN 2020 by @seanvree
 
 
 ***
@@ -55,7 +55,7 @@ NOTE: _The config.php file is located at: `[logarr install path]/assets/config/c
 'rftime' => '180000',
 ```
 - Specifies how frequently (in milliseconds) the UI clock will synchronize time with the hosting webserver.
-- Time deviation should be minimal, therefore suggested value is ~ 180000 ms (3 min).
+- Time deviation should be minimal, therefore the suggested value is ~ 180000 ms (3 min).
 
 
 **5.  Log Auto-Update interval:** Log auto-update interval (in milliseconds) when enabled via the toggle switch in the Logarr UI.
@@ -76,7 +76,8 @@ NOTE: _The config.php file is located at: `[logarr install path]/assets/config/c
     'max-lines' => 2000,
 ```
 
-- _NOTE:  This value will drastically effect the loading time, and performance of Logarr. If the Logarr UI loads slow, lower this value and/or ensure your logs are not too large.  See "rflog" note above._
+- _NOTE:  This value will drastically affect the loading time, and performance of Logarr. If the Logarr UI loads slow, lower this value and/or ensure your logs are not too large.  See "rflog" note above._
+- _Example: It's imperative to understand that **EVERY time Logarr loads and/or performs a log refresh it must download the total size of ALL logs that are enabled** into the browser. Note that a log file with 2000 lines of text is approx 300KB in size._
 
 
 **8.  Logs:** Absolute path to the log file on the webserver's filesystem. 
